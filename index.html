@@ -1334,7 +1334,10 @@
               const bankBar = entry.target.querySelector("#bank-progress");
               if (bankBar) {
                 setTimeout(() => {
-                  bankBar.style.width = "74%";
+                  const porcentaje = "70%"; // <-- Cambia SOLO este número cuando suba la tesorería
+                  bankBar.style.width = porcentaje;
+                  const label = document.getElementById("bank-percent"); 
+                  if (label) label.textContent = porcentaje;
                 }, 200);
               }
               observer.unobserve(entry.target);
